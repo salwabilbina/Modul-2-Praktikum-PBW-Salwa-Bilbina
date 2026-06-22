@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            background-color: blue;
+        }
+
+        h1 {
+            font-size: 36px;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        .grid-item {
+            background-color: skyblue;
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media only screen and (max-width:600px) {
+
+            body {
+                background-color: red;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .grid-container {
+                grid-template-columns: 1fr;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Salwa Bilbina</h1>
+
+    <div class="grid-container">
+        <div class="grid-item">box 1</div>
+        <div class="grid-item">box 2</div>
+        <div class="grid-item">box 3</div>
+    </div>
+
+</body>
+
+</html>
